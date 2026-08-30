@@ -13,7 +13,7 @@ import com.example.bibliotecadigital.service.LivroService;
 
 @RestController
 @RequestMapping("/livros")
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = "https://biblioteca-digital-neon-one.vercel.app")
 public class LivroController {
 
     private final LivroService service;
